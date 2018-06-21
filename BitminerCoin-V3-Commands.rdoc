@@ -1,0 +1,159 @@
+This page Show all Commands Available for Bitminercoin V3 BUILD:
+
+**Bitminercoind Allowed options:**
+Command line options:
+  --help                                Produce help message
+  --version                             Output version information
+  --os-version 
+  --config-file arg (=bitminercoin.conf)                            Specify configuration file
+
+Command line options and settings options:
+  --data-dir arg (=/home/bitminer/.bitminercoin)                               Specify data directory
+  --log-file arg
+  --log-level arg (=2)
+  --no-console                          Disable daemon console commands
+  --testnet                             Used to deploy test nets. Checkpoints and hardcoded seeds are ignored,    network id is changed. Use it with 
+  --data-dir flag. The wallet must be launched with --testnet flag.
+  --enable-cors arg                     Adds header 'Access-Control-Allow-Origi
+                                        n' to the daemon's RPC responses. Uses 
+                                        the value as domain. Use * for all
+  --enable_blockexplorer                Enable blockchain explorer RPC
+  --print-genesis-tx                    Prints genesis' block tx hex to insert 
+                                        it to config and exits
+  --genesis-block-reward-address arg
+  --load-checkpoints arg                <default|filename> Use builtin default 
+                                        checkpoints or checkpoint csv file for 
+                                        faster initial blockchain sync
+  --rpc-bind-ip arg (=127.0.0.1)        Interface for RPC service
+  --rpc-bind-port arg (=12976)          Port for RPC service
+  --p2p-bind-ip arg (=0.0.0.0)          Interface for p2p network protocol
+  --p2p-bind-port arg (=11976)          Port for p2p network protocol
+  --p2p-external-port arg (=0)          External port for p2p network protocol 
+                                        (if port forwarding used with NAT)
+  --allow-local-ip                      Allow local ip add to peer list, mostly
+                                        in debug purposes
+  --add-peer arg                        Manually add peer to local peerlist
+  --add-priority-node arg               Specify list of peers to connect to and
+                                        attempt to keep the connection open
+  --add-exclusive-node arg              Specify list of peers to connect to 
+                                        only. If this option is given the 
+                                        options add-priority-node and seed-node
+                                        are ignored
+  --seed-node arg                       Connect to a node to retrieve peer 
+                                        addresses, and disconnect
+  --hide-my-port                        Do not announce yourself as peerlist 
+                                        candidate
+  --db-threads arg (=2)                 Nuber of background threads used for 
+                                        compaction and flush
+  --db-max-open-files arg (=100)        Number of open files that can be used 
+                                        by the DB
+  --db-write-buffer-size arg (=256)     Size of data base write buffer in 
+                                        megabytes
+  --db-read-cache-size arg (=10)        Size of data base read cache in 
+                                        megabytes
+
+**Walletd Common Options:**
+  -c [ --config ] arg                   configuration file
+  -h [ --help ]                         produce this help message and exit
+  --local                               start with local node (remote is 
+                                        default)
+  --testnet                             testnet mode
+  --version                             Output version information
+  --data-dir arg (=/home/bitminer/.bitminercoin)
+                                        Specify data directory
+  --bind-address arg (=127.0.0.1)       payment service bind address
+  --bind-port arg (=8070)               payment service bind port
+  --rpc-password arg                    Specify the password to access the rpc 
+                                        server.
+  --rpc-legacy-security                 Enable legacy mode (no password for 
+                                        RPC). WARNING: INSECURE. USE ONLY AS A 
+                                        LAST RESORT.
+  -w [ --container-file ] arg           container file
+  -p [ --container-password ] arg       container password
+  -g [ --generate-container ]           generate new container file with one 
+                                        wallet and exit
+  --view-key arg                        generate a container with this secret 
+                                        key view
+  --spend-key arg                       generate a container with this secret 
+                                        spend key
+  --mnemonic-seed arg                   generate a container with this mnemonic
+                                        seed
+  -d [ --daemon ]                       run as daemon in Unix or as service in 
+                                        Windows
+  -l [ --log-file ] arg                 log file
+  --server-root arg                     server root. The service will use it as
+                                        working directory. Don't set it if 
+                                        don't want to change it
+  --log-level arg                       log level
+  --SYNC_FROM_ZERO                      sync from timestamp 0
+  --address                             print wallet addresses and exit
+
+Remote Node Options:
+  --daemon-address arg (=localhost) turtlecoind address
+  --daemon-port arg (=11898)        daemon port
+
+Local Node Options:
+  --p2p-bind-ip arg (=0.0.0.0) Interface for p2p network protocol
+  --p2p-bind-port arg (=11976) Port for p2p network protocol
+  --p2p-external-port arg (=0) External port for p2p network protocol (if port 
+                               forwarding used with NAT)
+  --allow-local-ip             Allow local ip add to peer list, mostly in debug
+                               purposes
+  --add-peer arg               Manually add peer to local peerlist
+  --add-priority-node arg      Specify list of peers to connect to and attempt 
+                               to keep the connection open
+  --add-exclusive-node arg     Specify list of peers to connect to only. If 
+                               this option is given the options 
+                               add-priority-node and seed-node are ignored
+  --seed-node arg              Connect to a node to retrieve peer addresses, 
+                               and disconnect
+  --hide-my-port               Do not announce yourself as peerlist candidate
+
+**ZedWallet Commands:**
+  -h, --help                   Display this help message and exit
+  -v, --version                Display the version information and exit
+      --remote-daemon <url>    Connect to the remote daemon at <url>
+      --wallet-file <file>     Open the wallet <file>
+      --password <pass>        Use the password <pass> to open the wallet
+
+**PoolWallet Commands: **
+  address              Show current wallet public address
+  balance              Show current wallet balance
+  bc_height            Show blockchain height
+  exit                 Close wallet
+  export_keys          Show the secret keys of the opened wallet
+  help                 Show this help
+  incoming_transfers   Show incoming transfers
+  list_transfers       Show all known transfers
+  outgoing_transfers   Show outgoing transfers
+  payments             payments <payment_id_1> [<payment_id_2> ... <payment_id_N>] - Show payments <payment_id_1>, ... <payment_id_N>
+  reset                Discard cache data and start synchronizing from the start
+  save                 Save wallet synchronized data
+  set_log              set_log <level> - Change current log level, <level> is a number 0-4
+  transfer             transfer <mixin_count> <addr_1> <amount_1> [<addr_2> <amount_2> ... <addr_N> <amount_N>] [-p payment_id] [-f fee] - Transfer <amount_1>,... <amount_N> to <address_1>,... <address_N>, respectively. <mixin_count> is the number of transactions yours is indistinguishable from (from 0 to maximum available)
+  view_tx_outputs      view_tx_outputs <transaction_hash> - Find outputs that belong to you in a transaction
+
+**Miner Commands:**
+  -h [ --help ]                       Produce this help message and exit
+  --version                           Print the version number and exit
+  --address arg                       Valid cryptonote miner's address
+  --daemon-host arg (=127.0.0.1)      Daemon host
+  --daemon-rpc-port arg (=12976)      Daemon's RPC port
+  --daemon-address arg                Daemon host:port. If you use this option 
+                                      you must not use --daemon-host and 
+                                      --daemon-port options
+  --threads arg (=2)                  Mining threads count. Must not be greater
+                                      than you concurrency level. Default value
+                                      is your hardware concurrency level
+  --scan-time arg (=30)               Blockchain polling interval (seconds). 
+                                      How often miner will check blockchain for
+                                      updates
+  --log-level arg (=1)                Log level. Must be 0..5
+  --limit arg (=0)                    Mine exact quantity of blocks. 0 means no
+                                      limit
+  --first-block-timestamp arg (=0)    Set timestamp to the first mined block. 0
+                                      means leave timestamp unchanged
+  --block-timestamp-interval arg (=0) Timestamp step for each subsequent block.
+                                      May be set only if --first-block-timestam
+                                      p has been set. If not set blocks' 
+                                      timestamps remain unchanged
